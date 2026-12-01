@@ -1,55 +1,73 @@
-/* Theme: respects the OS preference until the visitor chooses a side. */
+/* Nav highlighting, contact form → mailto, footer year. No dependencies. */
 (function () {
-  var root = document.documentElement;
-  var toggle = document.getElementById('themeToggle');
-  var stored = null;
+  'use strict';
 
-  try { stored = localStorage.getItem('so-theme'); } catch (e) { /* private mode */ }
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
 
-  var initial = stored ||
-    (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  /* Active section: scroll position beats IntersectionObserver here — simpler to
+     reason about, works identically on every browser and with anchor jumps. */
+  var sections = links.map(function (link) {
+    return document.getElementById(link.getAttribute('href').slice(1));
+  }).filter(Boolean);
 
-  apply(initial);
-
-  function apply(theme) {
-    root.setAttribute('data-theme', theme);
-    if (toggle) toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-  }
-
-  if (toggle) {
-    toggle.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      apply(next);
-      try { localStorage.setItem('so-theme', next); } catch (e) { /* ignore */ }
+  function markActive() {
+    if (!sections.length) return;
+    var line = window.scrollY + window.innerHeight * 0.35;
+    var current = null;
+    sections.forEach(function (section) {
+      if (section.offsetTop <= line) current = section.id;
+    });
+    /* Bottom of the page: always light up the last section. */
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) {
+      current = sections[sections.length - 1].id;
+    }
+    links.forEach(function (link) {
+      link.classList.toggle('is-active', link.getAttribute('href') === '#' + current);
     });
   }
 
-  /* Active section in the nav */
-  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
-  var map = {};
-  links.forEach(function (link) {
-    var id = link.getAttribute('href').slice(1);
-    var target = document.getElementById(id);
-    if (target) map[id] = link;
-  });
+  window.addEventListener('scroll', markActive, { passive: true });
+  window.addEventListener('resize', markActive);
+  markActive();
 
-  if ('IntersectionObserver' in window && Object.keys(map).length) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        links.forEach(function (l) { l.classList.remove('is-active'); });
-        var active = map[entry.target.id];
-        if (active) active.classList.add('is-active');
-      });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-
-    Object.keys(map).forEach(function (id) {
-      var section = document.getElementById(id);
-      if (section) observer.observe(section);
-    });
-  }
-
-  /* Footer year */
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+
+  /* Contact form: no backend, so compose a mailto with everything filled in. */
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+
+  if (form) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      var name = form.elements.name.value.trim();
+      var email = form.elements.email.value.trim();
+      var message = form.elements.message.value.trim();
+
+      function fail(text) {
+        note.textContent = text;
+        note.classList.add('is-error');
+      }
+
+      note.classList.remove('is-error');
+
+      if (!name || !email || !message) return fail('Fill in all three fields and I’ll get back to you.');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail('That email address doesn’t look right.');
+
+      var subject = 'Portfolio enquiry — ' + name;
+      var body = message + '\n\n—\n' + name + '\n' + email;
+      note.textContent = 'Opening your mail app… If nothing happens, email samuel.ortiz.inq@gmail.com directly.';
+      window.location.href = 'mailto:samuel.ortiz.inq@gmail.com'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+    });
+
+    Array.prototype.forEach.call(form.querySelectorAll('input, textarea'), function (field) {
+      field.addEventListener('input', function () {
+        note.classList.remove('is-error');
+        note.textContent = 'Opens your mail app with the message ready. Nothing is stored on this site.';
+      });
+    });
+  }
 })();

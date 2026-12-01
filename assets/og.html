@@ -3,48 +3,46 @@
 <head>
 <meta charset="utf-8">
 <title>OG card</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400&family=Ubuntu:wght@400;500&display=swap">
 <style>
   * { margin: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; }
   body {
-    background: #0f0e0d;
-    color: #f1ede4;
+    background: #262d34;
+    color: #fff;
     font-family: "IBM Plex Sans", sans-serif;
-    padding: 72px 80px 64px;
+    padding: 64px 72px 56px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     position: relative;
     overflow: hidden;
   }
-  .eyebrow {
+  .status {
     font-family: "IBM Plex Mono", monospace;
     font-size: 15px;
-    letter-spacing: .18em;
+    letter-spacing: .12em;
     text-transform: uppercase;
-    color: #a39c8f;
+    color: #b3bcc4;
     display: flex; align-items: center; gap: 12px;
   }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: #e8845a; }
+  .status i { width: 9px; height: 9px; border-radius: 50%; background: #12f7d6; display: inline-block; }
   h1 {
-    font-family: "Newsreader", Georgia, serif;
-    font-weight: 400;
-    font-size: 74px;
-    line-height: 1.02;
-    letter-spacing: -.02em;
-    max-width: 15ch;
+    font-family: "Ubuntu", sans-serif; font-weight: 400;
+    font-size: 96px; line-height: .88; letter-spacing: -.035em;
+    color: #97f9eb; text-transform: lowercase;
   }
-  h1 em { font-style: italic; color: #e8845a; }
-  .bottom { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #2b2925; padding-top: 22px; }
-  .who { font-family: "Newsreader", Georgia, serif; font-size: 30px; }
-  .who span { display: block; font-family: "IBM Plex Mono", monospace; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #a39c8f; margin-top: 8px; }
-  .stack { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: #a39c8f; text-align: right; line-height: 1.7; }
+  h1 span { display: block; }
+  h1 span + span { margin-left: 96px; }
+  .bottom { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid rgba(255,255,255,.12); padding-top: 24px; }
+  .who { font-family: "IBM Plex Mono", monospace; font-size: 22px; }
+  .who span { display: block; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: #b3bcc4; margin-top: 10px; }
+  .stack { font-family: "IBM Plex Mono", monospace; font-size: 13px; color: #b3bcc4; text-align: right; line-height: 1.8; }
 </style>
 </head>
 <body>
-  <div class="eyebrow"><span class="dot"></span>Data Engineer · Remote · UTC−4</div>
-  <h1>I turn manual reporting into <em>pipelines that run themselves</em>.</h1>
+  <div class="status"><i></i>Data Engineer · Remote · UTC−4</div>
+  <h1><span>data</span><span>engineer</span></h1>
   <div class="bottom">
     <div class="who">Samuel Ortiz<span>weliveamongshadows.github.io</span></div>
     <div class="stack">Python · SQL (Oracle, SQL Server)<br>ETL · Data quality · Power BI</div>

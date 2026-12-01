@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SO">
-  <rect width="64" height="64" rx="8" fill="#14120f"/>
-  <text x="50%" y="56%" text-anchor="middle" dominant-baseline="middle"
-        font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#f6f4ef" letter-spacing="1">SO</text>
-  <rect x="8" y="47" width="48" height="2" fill="#a5431c"/>
+  <rect width="64" height="64" rx="10" fill="#262d34"/>
+  <text x="50%" y="49%" text-anchor="middle" dominant-baseline="middle"
+        font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" font-weight="500"
+        fill="#12f7d6" letter-spacing="-0.5">&lt;SO/&gt;</text>
+  <rect x="14" y="39" width="36" height="2" fill="#97f9eb" opacity="0.55"/>
 </svg>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,16 +9,15 @@
 <meta name="author" content="Samuel Ortiz">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Samuel Ortiz — Data Engineer">
-<meta property="og:description" content="Pipelines, BI layers and the automation that kills manual reporting. Python · SQL (Oracle, SQL Server) · Power BI.">
+<meta property="og:description" content="I turn manual reporting into pipelines that run themselves. Python · SQL (Oracle, SQL Server) · Power BI.">
 <meta property="og:url" content="https://weliveamongshadows.github.io/">
 <meta property="og:image" content="https://weliveamongshadows.github.io/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e0e0d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#262d34">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Ubuntu:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="assets/styles.css">
 <script type="application/ld+json">
 {
@@ -43,256 +42,292 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="mark" href="#top" aria-label="Samuel Ortiz — home">
-      <span class="mark-initials">SO</span>
+      <span class="mark-glyph" aria-hidden="true">&lt;SO/&gt;</span>
       <span class="mark-name">Samuel Ortiz</span>
     </a>
     <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme" aria-pressed="false">
-      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
-        <circle cx="12" cy="12" r="4.2"/>
-        <path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M5.6 5.6 7.2 7.2M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" stroke-linecap="round"/>
-      </svg>
-    </button>
+    <a class="nav-gh" href="https://github.com/WeLiveAmongShadows" target="_blank" rel="noopener" aria-label="GitHub profile">
+      <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
   </div>
 </header>
 
 <main id="main">
 
   <section class="hero" id="top">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Data Engineer · Santo Domingo, DR · Remote (UTC−4)</p>
-      <h1>I turn manual reporting into <em>pipelines that run themselves</em>.</h1>
-      <p class="lede">
-        Five years of data work across banking, fintech, supply chain and manufacturing. I build ETL
-        processes and BI layers with Python and SQL on Oracle and SQL Server — and every role has ended
-        with something manual turned into something automated.
-      </p>
-      <p class="lede-sub">
-        Chemical engineer by training: process-driven, metrics-first, comfortable in the same room as
-        operations, engineers and business stakeholders.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="mailto:samuel.ortiz.inq@gmail.com">samuel.ortiz.inq@gmail.com</a>
-        <a class="btn btn-ghost" href="assets/samuel-ortiz-cv.pdf" download>Download CV<span class="ext" aria-hidden="true">↓</span></a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/samuel-ortiz-6455981a0" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span></a>
-        <a class="btn btn-ghost" href="https://github.com/WeLiveAmongShadows" target="_blank" rel="noopener">GitHub<span class="ext" aria-hidden="true">↗</span></a>
-      </div>
-    </div>
+    <div class="hero-inner">
+      <p class="status"><span class="dot" aria-hidden="true"></span>Available for work — remote, UTC−4</p>
+      <h1 class="mega" aria-label="Data engineer"><span>data</span><span>engineer</span></h1>
 
-    <aside class="hero-side">
-      <figure class="portrait" aria-label="Portrait of Samuel Ortiz">
-        <span class="portrait-mono" aria-hidden="true">SO</span>
-        <!-- PHOTO: save the portrait as assets/photo.jpg, then uncomment the line below.
-        <img src="assets/photo.jpg" alt="Samuel Ortiz" width="640" height="800" loading="eager">
-        -->
-      </figure>
-      <div class="now">
-        <p class="now-label">Currently</p>
-        <p class="now-role">Data Engineer</p>
-        <p class="now-company">STI Data &amp; Business Intelligence · 2023 — present</p>
-      </div>
-    </aside>
-  </section>
-
-  <section class="stack-strip" aria-label="Core stack">
-    <ul>
-      <li>Python</li><li>SQL · PL/SQL · T-SQL</li><li>Oracle</li><li>SQL Server</li>
-      <li>Power BI</li><li>Pandas</li><li>Databricks</li><li>Azure</li>
-    </ul>
-  </section>
-
-  <section class="section" id="work">
-    <div class="section-head">
-      <h2><span class="num">01</span> Selected work</h2>
-      <p class="section-note">Four builds, four different industries — the same pattern each time: something repetitive, done by hand, replaced by something that runs on its own.</p>
-    </div>
-
-    <ol class="work-list">
-      <li class="work-item">
-        <div class="work-meta"><span class="year">2025</span><span class="org">STI</span></div>
-        <div class="work-body">
-          <h3>Scraping application for external data</h3>
-          <p class="work-problem">Analysis depended on data living outside the internal systems — collected by hand, in whatever shape it arrived.</p>
-          <p class="work-did">Built a Python and Pandas application that collects and structures that external data so it can be joined, refreshed and analysed like anything else in the warehouse.</p>
-          <ul class="tags"><li>Python</li><li>Pandas</li><li>Data wrangling</li></ul>
-        </div>
-      </li>
-
-      <li class="work-item">
-        <div class="work-meta"><span class="year">2023</span><span class="org">GCS International</span></div>
-        <div class="work-body">
-          <h3>Transaction reporting that writes itself</h3>
-          <p class="work-problem">Financial reports for transactions were assembled and re-checked by hand, cycle after cycle.</p>
-          <p class="work-did">Automated the generation of those reports, and led the dashboard work behind the strategic decisions the reports fed.</p>
-          <ul class="tags"><li>SQL</li><li>Power BI</li><li>Reporting automation</li></ul>
-        </div>
-      </li>
-
-      <li class="work-item">
-        <div class="work-meta"><span class="year">2022</span><span class="org">EATON</span></div>
-        <div class="work-body">
-          <h3>Data migration without the copy-paste</h3>
-          <p class="work-problem">Operational data had to move between systems, and the move was a manual, error-prone routine.</p>
-          <p class="work-did">Automated the migration flows with Selenium, then modelled the operational data into dashboards the process teams actually used.</p>
-          <ul class="tags"><li>Selenium</li><li>Data migration</li><li>Dashboards</li></ul>
-        </div>
-      </li>
-
-      <li class="work-item">
-        <div class="work-meta"><span class="year">2021</span><span class="org">Hanes Brands</span></div>
-        <div class="work-body">
-          <h3>Departmental KPIs on Power BI and SQL</h3>
-          <p class="work-problem">Process performance was discussed in meetings, without a shared, trustworthy number.</p>
-          <p class="work-did">Built the departmental KPI layer in Power BI backed by SQL, on top of the industrial and chemical process data the plant was already producing.</p>
-          <ul class="tags"><li>Power BI</li><li>SQL</li><li>KPI design</li></ul>
-        </div>
-      </li>
-    </ol>
-
-    <p class="aside-note">Code samples and the artifacts behind these builds are available on request — some of the source lives in private company repositories.</p>
-  </section>
-
-  <section class="section" id="experience">
-    <div class="section-head">
-      <h2><span class="num">02</span> Experience</h2>
-      <p class="section-note">Five years, five teams, one continuous thread: get the data right, then get it in front of the people who decide.</p>
-    </div>
-
-    <ol class="timeline">
-      <li>
-        <div class="tl-when"><span class="year">2023 — present</span></div>
-        <div class="tl-what">
-          <h3>Data Engineer <span class="at">·</span> <span class="org">STI Data and Business Intelligence</span></h3>
-          <p class="where">Santo Domingo, Dominican Republic</p>
-          <ul class="bullets">
-            <li>Build and maintain data pipelines; own data quality and the analytics processes around them.</li>
-            <li>Developed a data scraping application in Python and Pandas (2025) to bring external data into the analysis cycle.</li>
-            <li>Work across Oracle and SQL Server and the BI tooling that serves analytics and business reporting.</li>
+      <div class="hero-grid">
+        <article class="profile-card">
+          <div class="avatar" aria-label="Samuel Ortiz">
+            <span class="avatar-mono" aria-hidden="true">SO</span>
+            <!-- PHOTO: save the portrait as assets/photo.jpg, then uncomment:
+            <img src="assets/photo.jpg" alt="Samuel Ortiz" width="320" height="320" loading="eager">
+            -->
+          </div>
+          <p class="profile-name">Samuel Ortiz</p>
+          <p class="profile-role">Data Engineer</p>
+          <ul class="profile-meta">
+            <li><a href="mailto:samuel.ortiz.inq@gmail.com">samuel.ortiz.inq@gmail.com</a></li>
+            <li>Santo Domingo, Dominican Republic</li>
+            <li>Full-time / Remote contractor</li>
+            <li><a href="https://www.linkedin.com/in/samuel-ortiz-6455981a0" target="_blank" rel="noopener">linkedin.com/in/samuel-ortiz-6455981a0</a></li>
           </ul>
-        </div>
-      </li>
-      <li>
-        <div class="tl-when"><span class="year">2023</span></div>
-        <div class="tl-what">
-          <h3>Business Intelligence Coordinator <span class="at">·</span> <span class="org">GCS International</span></h3>
-          <ul class="bullets">
-            <li>Led data analysis and dashboard development for strategic business decisions.</li>
-            <li>Automated financial report generation for transactions (2023).</li>
+          <ul class="chips" aria-label="Core stack">
+            <li>Python</li><li>SQL</li><li>Oracle</li><li>Power BI</li>
           </ul>
-        </div>
-      </li>
-      <li>
-        <div class="tl-when"><span class="year">2022</span></div>
-        <div class="tl-what">
-          <h3>Business Intelligence Technician <span class="at">·</span> <span class="org">EATON</span></h3>
-          <ul class="bullets">
-            <li>Created dashboards and data models for operational process improvement.</li>
-            <li>Automated data migration processes using Selenium (2022).</li>
-          </ul>
-        </div>
-      </li>
-      <li>
-        <div class="tl-when"><span class="year">2021</span></div>
-        <div class="tl-what">
-          <h3>Process Technician <span class="at">·</span> <span class="org">Hanes Brands Inc.</span></h3>
-          <ul class="bullets">
-            <li>Monitored industrial and chemical processes; supported process automation.</li>
-            <li>Built departmental KPIs using Power BI and SQL (2021).</li>
-          </ul>
-        </div>
-      </li>
-      <li>
-        <div class="tl-when"><span class="year">2020</span></div>
-        <div class="tl-what">
-          <h3>Quality Supervisor <span class="at">·</span> <span class="org">Domingo Rijo S.A.</span></h3>
-          <ul class="bullets">
-            <li>Led quality assurance systems and data-driven process control improvements.</li>
-          </ul>
-        </div>
-      </li>
-    </ol>
-  </section>
+          <a class="btn-mint" href="assets/samuel-ortiz-cv.pdf" download>Download CV<span aria-hidden="true">↓</span></a>
+        </article>
 
-  <section class="section" id="skills">
-    <div class="section-head">
-      <h2><span class="num">03</span> Skills</h2>
-      <p class="section-note">Deep enough in the database to debug it, close enough to the business to know which number they meant.</p>
-    </div>
+        <aside class="stats" aria-label="At a glance">
+          <div class="stat"><p class="stat-num">05</p><p class="stat-label">Years of<br>experience</p></div>
+          <div class="stat"><p class="stat-num">05</p><p class="stat-label">Companies<br>shipped for</p></div>
+          <div class="stat"><p class="stat-num">04</p><p class="stat-label">Industries<br>covered</p></div>
+        </aside>
+      </div>
 
-    <div class="skill-grid">
-      <div class="skill-col">
-        <h3>Languages</h3>
-        <ul><li>Python</li><li>SQL — PL/SQL, T-SQL</li><li>Shell scripting (Linux)</li></ul>
-      </div>
-      <div class="skill-col">
-        <h3>Data engineering</h3>
-        <ul><li>ETL / ELT processes</li><li>Data pipelines</li><li>Data quality</li><li>Wrangling &amp; cleaning</li><li>Data migration</li></ul>
-      </div>
-      <div class="skill-col">
-        <h3>Databases</h3>
-        <ul><li>Oracle</li><li>SQL Server</li></ul>
-      </div>
-      <div class="skill-col">
-        <h3>BI &amp; visualization</h3>
-        <ul><li>Power BI</li><li>Cognos BI</li><li>KPI &amp; dashboard design</li></ul>
-      </div>
-      <div class="skill-col">
-        <h3>Cloud &amp; platform</h3>
-        <ul><li>Azure (fundamentals)</li><li>AWS (fundamentals)</li><li>Databricks — bootcamp level</li></ul>
-      </div>
-      <div class="skill-col">
-        <h3>Ways of working</h3>
-        <ul><li>Agile / Scrum</li><li>Automation-first (Pandas, Selenium)</li><li>English with US-based teams</li></ul>
+      <div class="hero-lede">
+        <h2>Hey, I’m Samuel<span class="accent">.</span></h2>
+        <p>I turn manual reporting into <span class="hl">pipelines that run themselves</span> — and put the numbers on dashboards people actually open. Python, SQL on Oracle and SQL Server, Power BI, and the automation in between.</p>
+        <a class="talk" href="#contact">Let’s talk <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <section class="section section-split" id="education">
-    <div class="section-head">
-      <h2><span class="num">04</span> Education</h2>
-    </div>
-    <div class="edu-wrap">
-      <div class="edu-primary">
-        <p class="edu-degree">BSc, Chemical Engineering</p>
-        <p class="edu-school">Universidad Autónoma de Santo Domingo · 2015 — 2021</p>
-        <p class="edu-note">The route into data ran through process control and quality: same instinct for measurement, different tools.</p>
+  <section class="band" id="about">
+    <div class="wrap">
+      <p class="eyebrow">About me</p>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2 class="section-title">Hello!</h2>
+          <p>I’m Samuel, a data engineer with five years across banking, fintech, supply chain and manufacturing. I build ETL processes, data pipelines and BI layers with <b>Python</b>, <b>SQL</b> and <b>Power BI</b> — and I automate the reporting and migration work that everyone else keeps doing by hand.</p>
+          <p>I came in through chemical engineering: process control and quality, where a number is only useful if it is defined, measured and trusted the same way twice. That instinct is what I do now — get the data right, then get it in front of the people who decide.</p>
+          <p>Most of my work lives inside company systems, so the case studies below describe the problem and the build rather than linking a repo. Ask and I’ll walk you through it.</p>
+        </div>
+
+        <aside class="facts">
+          <div class="facts-head">
+            <span class="facts-glyph" aria-hidden="true">&lt;SO/&gt;</span>
+            <p class="facts-note">Profile, condensed</p>
+          </div>
+          <dl>
+            <div><dt>Based in</dt><dd>Santo Domingo, DR</dd></div>
+            <div><dt>Timezone</dt><dd>AST · UTC−4</dd></div>
+            <div><dt>Languages</dt><dd>Spanish (native) · English (professional)</dd></div>
+            <div><dt>Focus</dt><dd>Data engineering · analytics engineering</dd></div>
+            <div><dt>Currently</dt><dd>Data Engineer at STI Data &amp; BI</dd></div>
+          </dl>
+        </aside>
       </div>
-      <ul class="edu-list">
-        <li><span class="year">2025</span> Data Engineering with AI and Databricks — Smart Data <span class="kind">bootcamp</span></li>
-        <li><span class="year">2025</span> Data Analyst with Power BI — Microsoft <span class="kind">certification</span></li>
-        <li><span class="year">2022</span> SQL in Data Analysis &amp; Business Intelligence — BlueLine Learning <span class="kind">course</span></li>
-        <li><span class="year">2022</span> Data Science for Everyone — 365 Careers <span class="kind">course</span></li>
-        <li><span class="year">2021</span> Data Analysis with Power BI — Platzi <span class="kind">diploma</span></li>
-        <li><span class="year">2020</span> Data Analytics for Lean Six Sigma — University of Amsterdam <span class="kind">diploma</span></li>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="skills">
+    <div class="wrap">
+      <p class="eyebrow">Skills</p>
+      <div class="band-head">
+        <h2 class="section-title">Skills</h2>
+        <p class="band-sub">The tools I reach for, and what I use them for. I’m still adding to the list — Databricks is the newest entry.</p>
+      </div>
+
+      <div class="skill-cards">
+        <article class="skill-card">
+          <p class="skill-kicker">01</p>
+          <h3>Data engineering</h3>
+          <p class="skill-tags">Python · SQL · ETL</p>
+          <ul>
+            <li>ETL and ELT processes, batch pipelines from source to warehouse</li>
+            <li>Data quality checks, reconciliation and documentation of definitions</li>
+            <li>Wrangling, cleaning and restructuring messy operational data</li>
+            <li>Data migration between systems, automated rather than re-keyed</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <p class="skill-kicker">02</p>
+          <h3>Analytics &amp; BI</h3>
+          <p class="skill-tags">Power BI · SQL · KPIs</p>
+          <ul>
+            <li>Dashboards and semantic models in Power BI and Cognos BI</li>
+            <li>KPI design with the people who have to defend the number</li>
+            <li>SQL modelling on Oracle and SQL Server (PL/SQL, T-SQL)</li>
+            <li>Automated report generation replacing manual month-end work</li>
+          </ul>
+        </article>
+      </div>
+
+      <ul class="pill-row" aria-label="Toolbox">
+        <li>Python</li><li>Pandas</li><li>SQL</li><li>PL/SQL</li><li>T-SQL</li><li>Oracle</li><li>SQL Server</li>
+        <li>Selenium</li><li>Power BI</li><li>Cognos BI</li><li>Databricks</li><li>Azure</li><li>AWS</li><li>Git</li><li>Shell</li>
       </ul>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <div class="contact-inner">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to Data Engineer and Analytics Engineer roles · remote, contractor or EOR</p>
-      <h2>Have a pipeline that someone still runs by hand?</h2>
-      <a class="mailto" href="mailto:samuel.ortiz.inq@gmail.com">samuel.ortiz.inq@gmail.com</a>
-      <div class="contact-links">
-        <a href="https://www.linkedin.com/in/samuel-ortiz-6455981a0" target="_blank" rel="noopener">LinkedIn<span class="ext" aria-hidden="true">↗</span></a>
-        <a href="https://github.com/WeLiveAmongShadows" target="_blank" rel="noopener">GitHub<span class="ext" aria-hidden="true">↗</span></a>
-        <a href="assets/samuel-ortiz-cv.pdf" download>Download CV<span class="ext" aria-hidden="true">↓</span></a>
-        <a href="https://vimeo.com/1103983499" target="_blank" rel="noopener">Intro video<span class="ext" aria-hidden="true">↗</span></a>
+  <section class="band" id="work">
+    <div class="wrap">
+      <p class="eyebrow">Work</p>
+      <div class="band-head">
+        <h2 class="section-title">Selected work</h2>
+        <p class="band-sub">Four builds, four industries. Same pattern each time: something repetitive, done by hand, replaced by something that runs on its own.</p>
       </div>
+
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="work-top"><span>2025</span><span>STI</span></div>
+          <h3>Scraping application for external data</h3>
+          <p class="work-line"><span class="work-key">Problem</span> Analysis depended on data living outside the internal systems — collected by hand, in whatever shape it arrived.</p>
+          <p class="work-line"><span class="work-key">Built</span> A Python and Pandas application that collects and structures external data so it can be refreshed, joined and analysed like anything else.</p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>Wrangling</li></ul>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top"><span>2023</span><span>GCS International</span></div>
+          <h3>Transaction reporting that writes itself</h3>
+          <p class="work-line"><span class="work-key">Problem</span> Financial reports for transactions were assembled and re-checked by hand, cycle after cycle.</p>
+          <p class="work-line"><span class="work-key">Built</span> Automated generation of those reports, plus the dashboard layer behind the strategic decisions they fed.</p>
+          <ul class="tags"><li>SQL</li><li>Power BI</li><li>Automation</li></ul>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top"><span>2022</span><span>EATON</span></div>
+          <h3>Data migration without the copy-paste</h3>
+          <p class="work-line"><span class="work-key">Problem</span> Operational data had to move between systems, and the move was a manual, error-prone routine.</p>
+          <p class="work-line"><span class="work-key">Built</span> Selenium automation for the migration flows, then data models and dashboards for the process teams.</p>
+          <ul class="tags"><li>Selenium</li><li>Migration</li><li>Dashboards</li></ul>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top"><span>2021</span><span>Hanes Brands</span></div>
+          <h3>Departmental KPIs on Power BI and SQL</h3>
+          <p class="work-line"><span class="work-key">Problem</span> Process performance was discussed in meetings without a shared, trustworthy number.</p>
+          <p class="work-line"><span class="work-key">Built</span> The departmental KPI layer in Power BI backed by SQL, on top of the process data the plant already produced.</p>
+          <ul class="tags"><li>Power BI</li><li>SQL</li><li>KPI design</li></ul>
+        </article>
+      </div>
+
+      <p class="aside-note">Source lives in private company repositories. Code samples, schemas and walkthroughs available on request.</p>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="experience">
+    <div class="wrap">
+      <p class="eyebrow">Experience</p>
+      <div class="band-head">
+        <h2 class="section-title">Where I’ve worked</h2>
+        <p class="band-sub">Five years, five teams, one continuous thread: get the data right, then get it in front of the people who decide.</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <p class="tl-year">2023 — now</p>
+          <div class="tl-body">
+            <h3>Data Engineer <span>· STI Data and Business Intelligence</span></h3>
+            <p class="tl-loc">Santo Domingo, DR</p>
+            <ul class="bullets">
+              <li>Build and maintain data pipelines; own data quality and the analytics processes around them.</li>
+              <li>Developed a data scraping application in Python and Pandas (2025).</li>
+              <li>Work across Oracle and SQL Server and the BI tooling that serves business reporting.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="tl-year">2023</p>
+          <div class="tl-body">
+            <h3>Business Intelligence Coordinator <span>· GCS International</span></h3>
+            <ul class="bullets">
+              <li>Led data analysis and dashboard development for strategic business decisions.</li>
+              <li>Automated financial report generation for transactions.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="tl-year">2022</p>
+          <div class="tl-body">
+            <h3>Business Intelligence Technician <span>· EATON</span></h3>
+            <ul class="bullets">
+              <li>Created dashboards and data models for operational process improvement.</li>
+              <li>Automated data migration processes using Selenium.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="tl-year">2021</p>
+          <div class="tl-body">
+            <h3>Process Technician <span>· Hanes Brands Inc.</span></h3>
+            <ul class="bullets">
+              <li>Monitored industrial and chemical processes; supported process automation.</li>
+              <li>Built departmental KPIs using Power BI and SQL.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="tl-year">2020</p>
+          <div class="tl-body">
+            <h3>Quality Supervisor <span>· Domingo Rijo S.A.</span></h3>
+            <ul class="bullets">
+              <li>Led quality assurance systems and data-driven process control improvements.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="education">
+        <p class="eyebrow">Education</p>
+        <ul>
+          <li><b>BSc, Chemical Engineering</b> — Universidad Autónoma de Santo Domingo <span>2015 — 2021</span></li>
+          <li>Data Engineering with AI and Databricks — Smart Data <span>2025</span></li>
+          <li>Data Analyst with Power BI — Microsoft <span>2025</span></li>
+          <li>SQL in Data Analysis &amp; BI — BlueLine Learning <span>2022</span></li>
+          <li>Data Analytics for Lean Six Sigma — University of Amsterdam <span>2020</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow eyebrow-dark">Contact</p>
+        <h2>Have a pipeline someone still runs by hand?</h2>
+        <p class="contact-sub">I’m available for full-time and contract work, remote from Santo Domingo (UTC−4), fully overlapped with US Eastern hours. The fastest route is email — I answer within a day.</p>
+        <a class="contact-mail" href="mailto:samuel.ortiz.inq@gmail.com">samuel.ortiz.inq@gmail.com</a>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/samuel-ortiz-6455981a0" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/WeLiveAmongShadows" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="assets/samuel-ortiz-cv.pdf" download>CV ↓</a></li>
+          <li><a href="https://vimeo.com/1103983499" target="_blank" rel="noopener">Intro video ↗</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <p class="form-title">Send me a message</p>
+        <label for="cf-name">Your name <span aria-hidden="true">*</span></label>
+        <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        <label for="cf-email">Your email <span aria-hidden="true">*</span></label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        <label for="cf-message">Your message <span aria-hidden="true">*</span></label>
+        <textarea id="cf-message" name="message" rows="5" required></textarea>
+        <button type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-note" id="formNote" role="status">Opens your mail app with the message ready. Nothing is stored on this site.</p>
+      </form>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="footer-inner">
-    <p>Samuel Ortiz — Data Engineer · Santo Domingo, Dominican Republic (UTC−4)</p>
-    <p class="footer-meta">Spanish (native) · English (professional) · <span id="year">2026</span></p>
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Samuel Ortiz — Data Engineer</p>
+    <p class="footer-meta">Plain HTML · CSS · no tracking</p>
+    <a class="to-top" href="#top">Back to top ↑</a>
   </div>
 </footer>
 
