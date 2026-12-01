@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weliveamongshadows.github.io/sitemap.xml
